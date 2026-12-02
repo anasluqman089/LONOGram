@@ -1,6 +1,8 @@
 # LONOGram
 _Hello everyone!_
 
+<img width="683" height="488" alt="image" src="https://github.com/user-attachments/assets/fb5049ed-2dc9-4df9-9214-7af88ade0756" />
+
 LonoGram is a custom wigglegram camera that uses 4x ESP32 S3 Wroom-1u RF module and 4x OV5640 camera.
 
 ## Power
@@ -142,3 +144,30 @@ Because **U4**, **U6**, and **U7** do not have USB connectors and share a UART b
 3. Assemble The Casing
     Print the case and use heat insert for the screw hole 4x M2.5 5mm heat insert. Use M2.5 6 - 7mm screw.
 
+## Schematics
+<img width="617" height="538" alt="image" src="https://github.com/user-attachments/assets/feb35b11-86e1-402d-a0a2-74d646f35471" />
+
+<img width="573" height="593" alt="image" src="https://github.com/user-attachments/assets/5813bb1f-ddc4-4606-a0f8-32f92c10f3a7" />
+
+<img width="713" height="584" alt="image" src="https://github.com/user-attachments/assets/41ab4607-1b12-468e-afc9-c644a51c8980" />
+
+<img width="596" height="471" alt="image" src="https://github.com/user-attachments/assets/277c6a39-c9f7-4056-a0ad-0844c8e99cf3" />
+
+<img width="802" height="507" alt="image" src="https://github.com/user-attachments/assets/c94676fc-78aa-4513-8930-aa17ecd1aaef" />
+
+## PCB
+<img width="1013" height="606" alt="image" src="https://github.com/user-attachments/assets/d5c4b0d2-906e-4775-9ebd-4793ec4ae0e9" />
+
+<img width="782" height="418" alt="image" src="https://github.com/user-attachments/assets/38c8639a-6d28-41b2-81b6-c180c75da94d" />
+
+<img width="776" height="419" alt="image" src="https://github.com/user-attachments/assets/393926a3-3794-4cc4-b34a-168e4138d094" />
+
+<img width="791" height="426" alt="image" src="https://github.com/user-attachments/assets/6dda9e2b-7687-4424-9d59-1cbc798dddee" />
+
+<img width="782" height="431" alt="image" src="https://github.com/user-attachments/assets/d3f42445-7ead-4337-9482-9c74d62f669b" />
+
+## CAD
+
+<img width="683" height="488" alt="image" src="https://github.com/user-attachments/assets/d60c1b00-8b3b-48f4-84ee-4cf69dc492ec" />
+
+<img width="563" height="422" alt="image" src="https://github.com/user-attachments/assets/16d06531-dda5-4bb1-9ef6-8ad7bb6caed0" />
