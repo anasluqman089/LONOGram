@@ -23,6 +23,10 @@ Button 2 - Turned on/off Flash
 
 OLED screen - Show battery perecentage, whether are flash on or off and show if the SD cardreader is okay or error.
 
+## CAD
+
+https://cad.onshape.com/documents/fed1358b8b056f82d4b21579/w/3a78db7bc155e531446ca772/e/7459b35e35b0f799b0880876?renderMode=0&uiState=6b1118bf431e12604a397f37
+
 ## Bill of Materials
 
 | Parts Name | Quantity | Market Price (USD) | Link to Buy |
